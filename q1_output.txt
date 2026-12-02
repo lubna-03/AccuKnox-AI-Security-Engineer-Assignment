@@ -1,0 +1,10 @@
+1999 | Learning Python | Mark Lutz, David Ascher
+2003 | Python programming | John M. Zelle
+2006 | Core Python programming | Wesley Chun
+2014 | Black Hat Python | Justin Seitz, Tim Arnold
+2016 | Core Python Programming | R. Nageswara Rao
+2016 | Python Programming | Adam Stewart
+2017 | Python | Joshua Welsh
+2019 | Python Programming | Reema Thareja
+2019 | Python Programming | Sarah Stewart
+2022 | Python Programming Crash Course | Alex Jaxson

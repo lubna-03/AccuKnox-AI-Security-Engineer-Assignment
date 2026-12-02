@@ -1,0 +1,2 @@
+Valid records: 6 | Skipped: 2
+Average score: 78.5
